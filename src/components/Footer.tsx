@@ -44,14 +44,14 @@ export default function Footer() {
           </h4>
 
           <div className="mt-4 sm:mt-6 flex flex-col gap-1">
-            <a href="mailto:office@zenotechnologies.in" className="text-white text-base sm:text-xl hover:underline break-all">
-              office@zenotechnologies.in
+            <a href="mailto:inquiry@zenounifiedsolutions.com" className="text-white text-base sm:text-xl hover:underline break-all">
+              inquiry@zenounifiedsolutions.com
             </a>
-            <a href="mailto:javed@zenotechnologies.in" className="text-white text-base sm:text-xl hover:underline break-all">
-              javed@zenotechnologies.in
+            <a href="mailto:mjs@zenounifiedsolutions.com" className="text-white text-base sm:text-xl hover:underline break-all">
+              mjs@zenounifiedsolutions.com
             </a>
-            <a href="mailto:javed@zenotechnologies.in" className="text-white text-base sm:text-xl hover:underline break-all">
-              saif@zenotechnologies.in
+            <a href="mailto:saif@zenounifiedsolutions.com" className="text-white text-base sm:text-xl hover:underline break-all">
+              saif@zenounifiedsolutions.com
             </a>
           </div>
 
@@ -77,8 +77,8 @@ export default function Footer() {
 
         <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-white/50 text-xs sm:text-sm">
           <span>MUMBAI, MAHARASHTRA, INDIA · REMOTE</span>
-          <a href="tel:+919867339964" className="hover:text-white">+91 9867339964</a>
-          <a href="tel:+966536201184" className="hover:text-white">+966 53 620 1184</a>
+          {/* <a href="tel:+919867339964" className="hover:text-white">+91 9867339964</a>
+          <a href="tel:+966536201184" className="hover:text-white">+966 53 620 1184</a> */}
         </div>
       </div>
 
