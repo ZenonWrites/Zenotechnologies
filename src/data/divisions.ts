@@ -7,10 +7,18 @@ import redesign from "../components/assets/redesign.jpeg";
 import application from "../components/assets/application.jpeg";
 import seo from "../components/assets/seo.jpeg";
 import ai from "../components/assets/ai.jpg"
-import instrumentation from "../components/assets/instrumentations.jpg"
+// import instrumentation from "../components/assets/instrumentations.jpg"
 import plant from "../components/assets/plant.jpg"
-import reliability from "../components/assets/reliability.jpg"
+// import reliability from "../components/assets/reliability.jpg"
 import safety from "../components/assets/safety.jpg"
+import industry from "../components/assets/industry.jpg"
+import review from "../components/assets/review.jpg"
+import contract from "../components/assets/contract.jpg"
+import control from "../components/assets/control.jpg"
+import projectPlanning from "../components/assets/project-planning.jpg"
+import technicalDrawing from "../components/assets/technical-drawing.jpg"
+import technicalStudies from "../components/assets/technical-studies.jpg"
+
 
 export interface ServiceGroup {
   id: string;
@@ -213,6 +221,7 @@ export const divisions: Division[] = [
         "Process Optimization & Advanced Process Control (APC)",
         "Honeywell, Yokogawa & Allen-Bradley (Rockwell) Platforms",
       ],
+      image: industry,
     },
     {
       id: "02",
@@ -226,6 +235,7 @@ export const divisions: Division[] = [
         "Functional Design Specification (FDS) Review",
         "Engineering Deliverables Verification & Compliance Assessment",
       ],
+      image : review ,
     },
     {
       id: "03",
@@ -238,6 +248,7 @@ export const divisions: Division[] = [
         "Equipment Selection & Recommendation",
         "Procurement Engineering Support",
       ],
+      image: contract,
     },
     {
       id: "04",
@@ -250,6 +261,7 @@ export const divisions: Division[] = [
         "Material Submittal & Technical Query Evaluation",
         "Vendor Coordination & Technical Resolution",
       ],
+      image: technicalDrawing,
     },
     {
       id: "05",
@@ -266,6 +278,7 @@ export const divisions: Division[] = [
         "Process Interlock Testing",
         "Plant Start-up & Performance Verification",
       ],
+      image: plant,
     },
     {
       id: "06",
@@ -279,6 +292,7 @@ export const divisions: Division[] = [
         "Troubleshooting & Root Cause Analysis",
         "Preventive & Corrective Maintenance Support",
       ],
+      image: control,
     },
     {
       id: "07",
@@ -290,6 +304,7 @@ export const divisions: Division[] = [
         "Engineering Man-Hour Estimation",
         "Cost Optimization & Value Engineering Studies",
       ],
+      image: projectPlanning,
     },
     {
       id: "08",
@@ -303,6 +318,7 @@ export const divisions: Division[] = [
         "Instrumentation & Control System Audits",
         "Technical Investigations for Plant Operational Issues",
       ],
+      image: technicalStudies,
     },
     {
       id: "09",
@@ -315,6 +331,7 @@ export const divisions: Division[] = [
         "Process Risk Reduction Recommendations",
         "Functional Safety Compliance Support",
       ],
+      image: safety,
     },
   ],
 },
