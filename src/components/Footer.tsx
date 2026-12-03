@@ -78,7 +78,7 @@ export default function Footer() {
         <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-white/50 text-xs sm:text-sm">
           <span>MUMBAI, MAHARASHTRA, INDIA · REMOTE</span>
           {/* <a href="tel:+919867339964" className="hover:text-white">+91 9867339964</a>
-          <a href="tel:+966536201184" className="hover:text-white">+966 53 620 1184</a> */}
+          <a href="tel:+966536201184" className="hover:text-white">+91 255 253 2269</a> */}
         </div>
       </div>
 

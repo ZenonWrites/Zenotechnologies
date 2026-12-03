@@ -10,7 +10,7 @@ Add real projects in `src/data/projects.ts` with the matching `division` id.
 
 ## Fixed
 - /technologies link (now /technology; old URL redirects), /about now exists, /services redirects to /divisions
-- Footer links, emails (mailto now matches shown address), phone (+966 53 620 1184), removed UA/EN switcher and placeholder logos
+- Footer links, emails (mailto now matches shown address), phone (+91 63 254 1234), removed UA/EN switcher and placeholder logos
 - Service images (were used as CSS classes, never rendered) and the mobile typo
 - Dead buttons (View Portfolio, Create New, View Service Details)
 - Fake portfolio page replaced by real projects with division filter

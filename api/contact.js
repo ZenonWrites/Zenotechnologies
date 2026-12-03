@@ -89,7 +89,7 @@ export default async function handler(req, res) {
   const division = clean(body.division, 80);
 
   if (!/^[+()\d\s\-.]{5,30}$/.test(phone)) {
-    return res.status(400).json({ error: "Enter a valid phone number, for example +966 53 620 1184." });
+    return res.status(400).json({ error: "Enter a valid phone number, for example +91 78 258 1234." });
   }
   if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     return res.status(400).json({ error: "Enter a valid email address, or leave the field empty." });
