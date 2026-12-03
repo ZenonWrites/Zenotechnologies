@@ -39,7 +39,7 @@ const FIELDS = [
 // The underline thickens on focus via box-shadow, so nothing shifts by a pixel.
 const fieldClasses =
   "mt-1 w-full border-0 border-b border-black bg-transparent pb-3 text-3xl tracking-tighter text-black outline-none " +
-  "placeholder:text-neutral-500 focus:shadow-[0_1px_0_0_#000] sm:text-4xl lg:text-5xl";
+  "placeholder:text-neutral-500 focus:shadow-[0_1px_0_0_#000] sm:text-4xl lg:text-4xl";
 
 // Same left offset as the reference: the form sits inset from the panel edge on desktop.
 const contentPadding = "px-5 sm:px-10 md:pl-[17%] md:pr-10";
@@ -187,7 +187,7 @@ export default function ContactDrawer({ isOpen, onClose, defaultDivision = "" }:
             ) : (
               <form
                 onSubmit={handleSubmit}
-                className={`${contentPadding} relative mt-10 pb-12 md:mt-12`}
+                className={`${contentPadding} relative mt-10 pb-12 md:mt-12 lg:-ml-20`}
               >
                 <div className="space-y-8 sm:space-y-10">
                   {FIELDS.map((field, i) => (
