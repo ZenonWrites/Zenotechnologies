@@ -115,85 +115,6 @@ export const divisions: Division[] = [
     ],
   },
   {
-    id: "fabrication",
-    slug: "fabrication",
-    name: "Fabrication & Construction",
-    short: "Custom fabrication and construction work, scoped and managed end to end.",
-    tagline: "FABRICATE. INSTALL. COMPLETE.",
-    description:
-      "From custom fabrication to construction packages, our fabrication specialist takes a job from drawing to finished work, while you deal with one point of contact.",
-    highlights: ["Custom fabrication", "Construction packages", "Site-ready delivery"],
-    delivery: "On-site work, scoped per project",
-    services: [
-      {
-        id: "01",
-        title: "Fabrication",
-        items: ["Structural Fabrication", "Custom Metalwork", "Gates, Grills & Railings", "Staircases", "Sheds & Roofing Structures", "Repairs & Modifications"],
-      },
-      {
-        id: "02",
-        title: "Construction support",
-        items: ["Site Assessment", "Material Planning", "Fabrication Drawings", "Installation", "Site Supervision", "Handover & Snagging"],
-      },
-    ],
-  },
-  {
-    id: "interiors",
-    slug: "interiors",
-    name: "Online Interior Design",
-    short: "Complete home interior design delivered 100% online.",
-    tagline: "PLAN. STYLE. VISUALISE.",
-    description:
-      "Our interior designer works entirely online: you share your space, measurements and taste, and receive layouts, moodboards and 3D visuals ready for your contractor to follow.",
-    highlights: ["Layouts & space planning", "Moodboards & 3D visuals", "No site visits needed"],
-    delivery: "100% online. No site visits",
-    services: [
-      {
-        id: "01",
-        title: "Residential interior design",
-        items: ["Full Home Design", "Single Room Design", "Kitchen & Wardrobe Design", "Living & Bedroom Design", "Lighting Plans", "Colour Schemes"],
-      },
-      {
-        id: "02",
-        title: "Space planning",
-        items: ["Furniture Layouts", "Floor Plan Optimisation", "Storage Planning", "Vastu-Aware Layouts"],
-      },
-      {
-        id: "03",
-        title: "Visualisation & selection",
-        items: ["Moodboards", "3D Renders", "Material & Finish Selection", "Furniture Shortlists", "Shopping Lists", "Design Consultation Calls"],
-      },
-    ],
-  },
-  // {
-  //   id: "drafting",
-  //   slug: "drafting",
-  //   name: "Drafting & Project Documentation",
-  //   short: "CAD drawings, drawing reviews and complete project documentation.",
-  //   tagline: "DRAW. REVIEW. DOCUMENT.",
-  //   description:
-  //     "Accurate CAD drafting and careful review of project drawings and documents, so your project goes to site, approval or tender with fewer errors.",
-  //   highlights: ["CAD drafting", "Drawing & project review", "Document sets"],
-  //   delivery: "Delivered remotely",
-  //   services: [
-  //     {
-  //       id: "01",
-  //       title: "CAD drafting",
-  //       items: ["2D Drawings in AutoCAD", "Floor Plans & Sections", "Detail Drawings", "As-Built Drawings", "Sketch-to-CAD Conversion", "Layout Drawings"],
-  //     },
-  //     {
-  //       id: "02",
-  //       title: "Project review",
-  //       items: ["Drawing Review", "Coordination Checks", "Specification Review", "Revision Tracking"],
-  //     },
-  //     {
-  //       id: "03",
-  //       title: "Documentation",
-  //       items: ["Drawing Sets for Approval", "Tender Documents", "Bill of Quantities Support", "Project Reports", "Document Control"],
-  //     },
-  //   ],
-  // },
-  {
   id: "instrumentation",
   slug: "instrumentation",
   name: "Process & Instrumentation Control Technical Support Services",
@@ -334,7 +255,86 @@ export const divisions: Division[] = [
       image: safety,
     },
   ],
-},
+  },
+  {
+    id: "fabrication",
+    slug: "fabrication",
+    name: "Fabrication & Construction",
+    short: "Custom fabrication and construction work, scoped and managed end to end.",
+    tagline: "FABRICATE. INSTALL. COMPLETE.",
+    description:
+      "From custom fabrication to construction packages, our fabrication specialist takes a job from drawing to finished work, while you deal with one point of contact.",
+    highlights: ["Custom fabrication", "Construction packages", "Site-ready delivery"],
+    delivery: "On-site work, scoped per project",
+    services: [
+      {
+        id: "01",
+        title: "Fabrication",
+        items: ["Structural Fabrication", "Custom Metalwork", "Gates, Grills & Railings", "Staircases", "Sheds & Roofing Structures", "Repairs & Modifications"],
+      },
+      {
+        id: "02",
+        title: "Construction support",
+        items: ["Site Assessment", "Material Planning", "Fabrication Drawings", "Installation", "Site Supervision", "Handover & Snagging"],
+      },
+    ],
+  },
+  {
+    id: "interiors",
+    slug: "interiors",
+    name: "Online Interior Design",
+    short: "Complete home interior design delivered 100% online.",
+    tagline: "PLAN. STYLE. VISUALISE.",
+    description:
+      "Our interior designer works entirely online: you share your space, measurements and taste, and receive layouts, moodboards and 3D visuals ready for your contractor to follow.",
+    highlights: ["Layouts & space planning", "Moodboards & 3D visuals", "No site visits needed"],
+    delivery: "100% online. No site visits",
+    services: [
+      {
+        id: "01",
+        title: "Residential interior design",
+        items: ["Full Home Design", "Single Room Design", "Kitchen & Wardrobe Design", "Living & Bedroom Design", "Lighting Plans", "Colour Schemes"],
+      },
+      {
+        id: "02",
+        title: "Space planning",
+        items: ["Furniture Layouts", "Floor Plan Optimisation", "Storage Planning", "Vastu-Aware Layouts"],
+      },
+      {
+        id: "03",
+        title: "Visualisation & selection",
+        items: ["Moodboards", "3D Renders", "Material & Finish Selection", "Furniture Shortlists", "Shopping Lists", "Design Consultation Calls"],
+      },
+    ],
+  },
+  // {
+  //   id: "drafting",
+  //   slug: "drafting",
+  //   name: "Drafting & Project Documentation",
+  //   short: "CAD drawings, drawing reviews and complete project documentation.",
+  //   tagline: "DRAW. REVIEW. DOCUMENT.",
+  //   description:
+  //     "Accurate CAD drafting and careful review of project drawings and documents, so your project goes to site, approval or tender with fewer errors.",
+  //   highlights: ["CAD drafting", "Drawing & project review", "Document sets"],
+  //   delivery: "Delivered remotely",
+  //   services: [
+  //     {
+  //       id: "01",
+  //       title: "CAD drafting",
+  //       items: ["2D Drawings in AutoCAD", "Floor Plans & Sections", "Detail Drawings", "As-Built Drawings", "Sketch-to-CAD Conversion", "Layout Drawings"],
+  //     },
+  //     {
+  //       id: "02",
+  //       title: "Project review",
+  //       items: ["Drawing Review", "Coordination Checks", "Specification Review", "Revision Tracking"],
+  //     },
+  //     {
+  //       id: "03",
+  //       title: "Documentation",
+  //       items: ["Drawing Sets for Approval", "Tender Documents", "Bill of Quantities Support", "Project Reports", "Document Control"],
+  //     },
+  //   ],
+  // },
 ];
 
 export const getDivision = (id: string) => divisions.find((d) => d.id === id);

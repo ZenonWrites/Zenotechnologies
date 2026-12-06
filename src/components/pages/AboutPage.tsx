@@ -116,8 +116,8 @@ export default function AboutPage() {
           <p className="text-white/40 text-sm uppercase tracking-wide">Get in touch</p>
           <p><a href="mailto:inquiry@zenounifiedsolutions.com" className="hover:text-white underline-offset-4 hover:underline">inquiry@zenounifiedsolutions.com</a></p>
           <p><a href="mailto:mjs@zenounifiedsolutions.com" className="hover:text-white underline-offset-4 hover:underline">mjs@zenounifiedsolutions.com</a></p>
+          <p><a href="+966566922003" className="hover:text-white">+966 566922003</a></p>
           <p><a href="tel:+919867339964" className="hover:text-white">+91 9867339964</a></p>
-          <p><a href="tel:+966536201184" className="hover:text-white">+91 236 226 9874</a></p>
           <p className="text-white/40 text-sm pt-2">Mumbai, Maharashtra, India · Remote</p>
         </div>
       </section>

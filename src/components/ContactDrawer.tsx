@@ -32,7 +32,7 @@ const EMPTY_FORM: FormState = {
 
 const FIELDS = [
   { name: "name", label: "(Name)", placeholder: "Your name", type: "text", autoComplete: "name", maxLength: 100, required: false },
-  { name: "phone", label: "(Phone)*", placeholder: "+91 12 55 369", type: "tel", autoComplete: "tel", maxLength: 30, required: true },
+  { name: "phone", label: "(Phone)*", placeholder: "+91 1234 555 369", type: "tel", autoComplete: "tel", maxLength: 30, required: true },
   { name: "email", label: "(Email)", placeholder: "you@example.com", type: "email", autoComplete: "email", maxLength: 200, required: false },
 ] as const;
 
