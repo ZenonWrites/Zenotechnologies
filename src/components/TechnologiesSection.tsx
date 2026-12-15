@@ -21,6 +21,13 @@ import {
   SiTypescript,
   SiAngular,
   SiPostgresql,
+  SiDocker,
+  SiTailwindcss,
+  SiNextdotjs,
+  SiExpress,
+  SiFirebase,
+  SiN8N,
+  SiLangchain,
 } from "react-icons/si";
 
 // Covers react-icons components and the custom AzureIcon / AwsIcon SVG components.
@@ -37,11 +44,12 @@ interface TechColumn {
 }
 
 const columns: TechColumn[] = [
-  {
+   {
     label: "FOUNDATIONS",
     items: [
       { label: "HTML", Icon: SiHtml5 },
       { label: "CSS", Icon: SiCss },
+      { label: "Tailwind CSS", Icon: SiTailwindcss },
       { label: "JavaScript", Icon: SiJavascript },
       { label: "PHP", Icon: SiPhp },
       { label: "mySQL", Icon: SiMysql },
@@ -54,24 +62,29 @@ const columns: TechColumn[] = [
     items: [
       { label: "Python", Icon: SiPython },
       { label: "React JS", Icon: SiReact },
+      { label: "Next.js", Icon: SiNextdotjs },
       { label: "Node JS", Icon: SiNodedotjs },
-      { label: "MERN Stack", Icon: Layers },
+      { label: "Express", Icon: SiExpress },
       { label: "MongoDB", Icon: SiMongodb },
       { label: "Django", Icon: SiDjango },
       { label: "FastAPI", Icon: SiFastapi },
       // { label: "Laravel", Icon: SiLaravel },
       { label: "Flutter", Icon: SiFlutter },
       { label: "React Native", Icon: SiReact },
+      { label: "Firebase", Icon: SiFirebase },
     ],
   },
   {
-    label: "ENTERPRISE & CLOUD",
+    label: "SCALABLE APPS, CLOUD",
     items: [
       { label: "TypeScript", Icon: SiTypescript },
       { label: "Angular", Icon: SiAngular },
-      { label: "Postgre", Icon: SiPostgresql },
+      { label: "PostgreSQL", Icon: SiPostgresql },
+      { label: "Docker", Icon: SiDocker },
       // { label: "MS Azure", Icon: AzureIcon },
       { label: "AWS", Icon: AwsIcon },
+      { label: "AI & LLM APIs", Icon: SiLangchain },
+      { label: "n8n Automation", Icon: SiN8N },
     ],
   },
 ];

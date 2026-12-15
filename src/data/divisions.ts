@@ -18,7 +18,8 @@ import control from "../components/assets/control.jpg"
 import projectPlanning from "../components/assets/project-planning.jpg"
 import technicalDrawing from "../components/assets/technical-drawing.jpg"
 import technicalStudies from "../components/assets/technical-studies.jpg"
-
+import maintainance from "../components/assets/maintainance.jpg"
+import uiux from "../components/assets/ui-ux.jpg"
 
 export interface ServiceGroup {
   id: string;
@@ -53,7 +54,7 @@ export interface Division {
  * Edit the copy for each division to match what your experts really offer.
  */
 export const divisions: Division[] = [
-  {
+    {
     id: "software",
     slug: "software",
     name: "Software & AI",
@@ -67,14 +68,14 @@ export const divisions: Division[] = [
       {
         id: "01",
         title: "Website development",
-        items: ["Angular Website Development", "Laravel Website Development", "Node.js Website Development", "React Website Development", "Vue.js Website Development", "WordPress Website Development"],
+        items: ["Next.js Website Development", "React Website Development", "Angular Website Development", "Node.js Website Development", "WordPress Website Development", "PHP & MySQL Website Development"],
         image: webdev,
       },
       {
         id: "02",
         title: "SaaS & AI solutions",
-        items: ["SaaS Product Development", "AI Chatbots & Assistants", "LLM Integrations", "Workflow Automation", "Data Pipelines & Dashboards", "API Development"],
-        image: ai ,
+        items: ["SaaS Product Development", "AI Chatbots & Assistants", "LLM & Document Q&A Integrations", "Workflow Automation (n8n, WhatsApp bots)", "Data Dashboards", "API Development"],
+        image: ai,
       },
       {
         id: "03",
@@ -85,7 +86,7 @@ export const divisions: Division[] = [
       {
         id: "04",
         title: "E-commerce",
-        items: ["Shopify Development", "WooCommerce Development", "Payment Gateway Integration", "Inventory Management", "Custom Storefronts", "Marketplace Integration"],
+        items: ["Shopify Development", "WooCommerce Development", "Payment Gateway Integration (UPI, Razorpay, Stripe)", "Inventory Management", "Custom Storefronts", "Marketplace Integration"],
         image: ecommerce,
       },
       {
@@ -97,20 +98,32 @@ export const divisions: Division[] = [
       {
         id: "06",
         title: "Redesign",
-        items: ["UX Audit", "Visual Refresh", "Responsive Redesign", "Content Restructuring", "Accessibility Improvements", "Conversion Optimization"],
+        items: ["UX Audit", "Visual Refresh", "Responsive Redesign", "Speed & Performance Optimization", "Accessibility Improvements", "Conversion Optimization"],
         image: redesign,
       },
       {
         id: "07",
         title: "Application development",
-        items: ["iOS App Development", "Android App Development", "Cross-Platform Apps", "App Maintenance", "App Store Optimization", "Push Notifications"],
+        items: ["Cross-Platform Apps (iOS & Android)", "Flutter App Development", "React Native App Development", "App Maintenance", "Play Store & App Store Publishing", "Push Notifications"],
         image: application,
       },
       {
         id: "08",
         title: "Search engine optimisation",
-        items: ["Keyword Research", "On-Page SEO", "Technical SEO", "Link Building", "Local SEO", "SEO Audits"],
+        items: ["Keyword Research", "On-Page SEO", "Technical SEO", "Content & Blog SEO", "Local SEO", "SEO Audits"],
         image: seo,
+      },
+      {
+        id: "09",
+        title: "UI/UX design",
+        items: ["Website UI Design", "Mobile App UI Design", "Wireframes & Prototypes", "Design Systems", "Usability Review", "Design-to-Code Handover"],
+        image: uiux,
+      },
+      {
+        id: "10",
+        title: "Maintenance & support",
+        items: ["Monthly Maintenance Plans", "Bug Fixes & Updates", "Security Updates & Backups", "Uptime Monitoring", "Performance Monitoring", "Priority Support"],
+        image: maintainance,
       },
     ],
   },
