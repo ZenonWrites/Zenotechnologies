@@ -1,5 +1,5 @@
 import type { ComponentType } from "react";
-import { ArrowDownRight, Layers } from "lucide-react";
+// import { ArrowDownRight, Layers } from "lucide-react";
 // import AzureIcon from "./AzureIcon";
 import AwsIcon from "./AwsIcon";
 import {
